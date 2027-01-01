@@ -6,6 +6,7 @@ import time
 import csv
 from datetime import date
 
+##String constants for exercise names
 
 # =============================
 # SETTINGS / THRESHOLDS
