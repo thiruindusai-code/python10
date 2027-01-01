@@ -6,8 +6,8 @@ import time
 import csv
 from datetime import date
 
-##String constants for exercise names
-
+# String constants for exercise names
+# Git status
 # =============================
 # SETTINGS / THRESHOLDS
 # =============================
